@@ -1,0 +1,13 @@
+series,n,adf_p,kpss_p,stationary_5pct
+Lagged_Inflation,262,0.989,0.01,False
+d_Inflation,261,0.0133,0.1,True
+Lagged_M2_Growth_CBN_YoY_t2,262,0.8056,0.1,False
+d_M2_Growth,261,0.0,0.1,True
+Lagged_FX_Trend,262,0.0008,0.012,False
+d_FX_Trend,262,0.0,0.1,True
+Lagged_FX_Vola,262,0.0,0.1,True
+log_FX_Vola,262,0.0,0.1,True
+Lagged_Oil_Vola,262,0.0,0.1,True
+log_Oil_Vola,262,0.0,0.1,True
+SVI_Expanding_t2,262,0.0,0.01,False
+d_SVI_Exp,262,0.0,0.1,True

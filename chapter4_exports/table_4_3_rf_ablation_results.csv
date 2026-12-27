@@ -1,0 +1,16 @@
+feature_set,rf_cfg,n,oof_base_rate,oof_pr_auc,oof_roc_auc,hold_base_rate,hold_pr_auc,hold_roc_auc
+Core-4 Levels (ref),reg_d2_bal_sub,261,0.107,0.1986,0.4614,0.0741,0.0912,0.4113
+Core-4 Levels (ref),reg_d2_unw,261,0.107,0.1406,0.4517,0.0741,0.0917,0.4237
+Core-4 Levels (ref),unreg_bal_sub,261,0.107,0.1355,0.4229,0.0741,0.098,0.5162
+Core-4 Stat (log_Vol + d_SVI check),reg_d2_bal_sub,261,0.107,0.1323,0.4044,0.0741,0.0783,0.3488
+Core-4 Stat (log_Vol + d_SVI check),reg_d2_unw,261,0.107,0.1134,0.3967,0.0741,0.0712,0.3712
+"8-Feat Full-Stat (d_Inf, d_M2, d_FXT, log_Vol)",reg_d2_bal_sub,260,0.107,0.1071,0.4332,0.0741,0.1092,0.475
+"8-Feat Full-Stat (d_Inf, d_M2, d_FXT, log_Vol)",reg_d2_unw,260,0.107,0.1024,0.4293,0.0741,0.1029,0.5012
+"8-Feat Macro-Stat (d_Inf, d_M2)",reg_d2_unw,260,0.107,0.1014,0.4164,0.0741,0.1008,0.4825
+"8-Feat Macro-Stat (d_Inf, d_M2)",reg_d2_bal_sub,260,0.107,0.0993,0.4282,0.0741,0.0971,0.4587
+"8-Feat Full-Stat (d_Inf, d_M2, d_FXT, log_Vol)",unreg_bal_sub,260,0.107,0.0912,0.3988,0.0741,0.1137,0.5
+Core-4 Stat (log_Vol + d_SVI check),unreg_bal_sub,261,0.107,0.0868,0.357,0.0741,0.063,0.37
+"8-Feat Macro-Stat (d_Inf, d_M2)",unreg_bal_sub,260,0.107,0.086,0.3784,0.0741,0.1309,0.4713
+8-Feat Levels (ref),reg_d2_unw,261,0.107,0.0842,0.3474,0.0741,0.071,0.3975
+8-Feat Levels (ref),reg_d2_bal_sub,261,0.107,0.0795,0.3388,0.0741,0.0612,0.3438
+8-Feat Levels (ref),unreg_bal_sub,261,0.107,0.079,0.3433,0.0741,0.069,0.4225
