@@ -1,0 +1,2 @@
+series,window,n_obs,mean,std,min,median,max,mad_breaks_gt_3_5,chow_sup_f_stat,chow_break_date,pre_break_mean,post_break_mean
+Lagged_Inflation,2003-03 to 2024-12,262,13.928,6.219,3.0,12.4,34.19,41,125.82,2020-10-01,11.968,22.035
